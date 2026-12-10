@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R /Annots [8 0 R 9 0 R] >>
+endobj
+4 0 obj
+<< /Length 6484 >>
+stream
+BT 0.118 0.227 0.541 rg /F2 15.5 Tf 1 0 0 1 54.00 782.00 Tm (EP1 - Cria\347\343o e An\341lise de Base de Imagens Dom\351sticas) Tj ET
+BT 0.294 0.333 0.388 rg /F1 10 Tf 1 0 0 1 54.00 764.00 Tm (Disciplina: Vis\343o Computacional   |   Entrega: Exerc\355cio-Programa 1 \(EP1\)) Tj ET
+0.118 0.227 0.541 RG 1.80 w 54.00 754.00 m 541.00 754.00 l S
+BT 0.118 0.227 0.541 rg /F2 11.5 Tf 1 0 0 1 54.00 730.00 Tm (Integrantes do Grupo) Tj ET
+0.878 0.902 0.925 RG 0.70 w 54.00 724.00 m 541.00 724.00 l S
+BT 0.122 0.161 0.216 rg /F2 10 Tf 1 0 0 1 64.00 707.00 Tm (\225  Carlos Kamay de Souza Abreu) Tj ET
+BT 0.122 0.161 0.216 rg /F2 10 Tf 1 0 0 1 64.00 692.00 Tm (\225  Gabrielle Ferreira de Oliveira) Tj ET
+BT 0.122 0.161 0.216 rg /F2 10 Tf 1 0 0 1 64.00 677.00 Tm (\225  Victor Luis Teixeira Reis) Tj ET
+BT 0.118 0.227 0.541 rg /F2 11.5 Tf 1 0 0 1 54.00 652.00 Tm (Link do Reposit\363rio Git do Projeto) Tj ET
+0.878 0.902 0.925 RG 0.70 w 54.00 646.00 m 541.00 646.00 l S
+0.941 0.957 1.000 rg 0.749 0.859 0.996 RG 0.80 w 54.00 588.00 487.00 48.00 re B
+0.114 0.306 0.847 rg 54.00 588.00 3.50 48.00 re f
+BT 0.122 0.161 0.216 rg /F2 9.8 Tf 1 0 0 1 66.00 617.00 Tm (Reposit\363rio do Projeto:) Tj ET
+BT 0.114 0.306 0.847 rg /F2 9.8 Tf 1 0 0 1 186.00 617.00 Tm (https://github.com/Kamay821/visao-computacional) Tj ET
+0.114 0.306 0.847 RG 0.60 w 186.00 615.50 m 422.00 615.50 l S
+BT 0.122 0.161 0.216 rg /F2 9.8 Tf 1 0 0 1 66.00 600.00 Tm (Pasta EP1 \(Direto\):) Tj ET
+BT 0.114 0.306 0.847 rg /F2 9.8 Tf 1 0 0 1 186.00 600.00 Tm (https://github.com/Kamay821/visao-computacional/tree/main/EP1) Tj ET
+0.114 0.306 0.847 RG 0.60 w 186.00 598.50 m 491.00 598.50 l S
+BT 0.118 0.227 0.541 rg /F2 11.5 Tf 1 0 0 1 54.00 566.00 Tm (Organiza\347\343o da Pasta EP1 no Reposit\363rio) Tj ET
+0.878 0.902 0.925 RG 0.70 w 54.00 560.00 m 541.00 560.00 l S
+BT 0.122 0.161 0.216 rg /F1 9.8 Tf 1 0 0 1 54.00 544.00 Tm (No reposit\363rio acima, a pasta EP1 cont\351m o c\363digo-fonte \(.ipynb\), a base de imagens e os metadados:) Tj ET
+0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 0.80 w 54.00 387.80 487.00 148.20 re B
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 521.00 Tm (visao-computacional/) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 508.80 Tm (  +-- EP1/) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 496.60 Tm (       +-- EP1_dataset.ipynb      # C\363digo \(leitura, tabelas sum\341rias e fun\347\365es MNIST-like\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 484.40 Tm (       +-- dados/                 # Base com 60 imagens \(.jpg em resolu\347\343o nativa\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 472.20 Tm (       |    +-- caneca/           # 12 fotos \(3 objetos x 4 ilumina\347\365es x 1 repeti\347\343o\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 460.00 Tm (       |    +-- chave/            # 12 fotos \(3 objetos x 4 ilumina\347\365es x 1 repeti\347\343o\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 447.80 Tm (       |    +-- escova_de_dente/  # 12 fotos \(3 objetos x 4 ilumina\347\365es x 1 repeti\347\343o\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 435.60 Tm (       |    +-- relogio/          # 12 fotos \(3 objetos x 4 ilumina\347\365es x 1 repeti\347\343o\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 423.40 Tm (       |    +-- tenis/            # 12 fotos \(3 objetos x 4 ilumina\347\365es x 1 repeti\347\343o\)) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 411.20 Tm (       +-- metadados/) Tj ET
+BT 0.122 0.161 0.216 rg /F3 8.5 Tf 1 0 0 1 64.00 399.00 Tm (            +-- metadados.csv     # Arquivo CSV com os metadados completos das 60 amostras) Tj ET
+BT 0.118 0.227 0.541 rg /F2 11.5 Tf 1 0 0 1 54.00 365.80 Tm (Descri\347\343o Geral da Base de Imagens) Tj ET
+0.878 0.902 0.925 RG 0.70 w 54.00 359.80 m 541.00 359.80 l S
+BT 0.122 0.161 0.216 rg /F1 9.8 Tf 1 0 0 1 54.00 343.80 Tm (A base foi constru\355da a partir de fotografias originais de objetos dom\351sticos em suas resolu\347\365es nativas) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.8 Tf 1 0 0 1 54.00 330.30 Tm (\(totalizando 60 imagens e 187,42 MB\), dividida em Dados \(dados/<classe>/\) e Metadados \(codificados) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.8 Tf 1 0 0 1 54.00 316.80 Tm (tanto no nome padronizado de cada arquivo quanto na tabela estruturada metadados/metadados.csv\):) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.6 Tf 1 0 0 1 62.00 299.80 Tm (\225  5 classes de objetos:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.6 Tf 1 0 0 1 177.00 299.80 Tm (caneca, chave, escova_de_dente, relogio e tenis.) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.6 Tf 1 0 0 1 62.00 285.30 Tm (\225  3 objetos por classe:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.6 Tf 1 0 0 1 177.00 285.30 Tm (cada objeto fotografado em um fundo distinto \(3 varia\347\365es de fundo por classe\).) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.6 Tf 1 0 0 1 62.00 270.80 Tm (\225  4 ilumina\347\365es:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.6 Tf 1 0 0 1 147.00 270.80 Tm ({dentro de casa, fora de casa} x {de dia, de noite} \(dentro_dia, dentro_noite, fora_dia, fora_noite\).) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.6 Tf 1 0 0 1 62.00 256.30 Tm (\225  Padr\343o dos arquivos:) Tj ET
+BT 0.122 0.161 0.216 rg /F3 9 Tf 1 0 0 1 177.00 256.30 Tm (classe_objX_fundoY_ambiente_periodo_repZ.jpg) Tj ET
+BT 0.118 0.227 0.541 rg /F2 11.5 Tf 1 0 0 1 54.00 233.30 Tm (Resumo do Notebook \(EP1/EP1_dataset.ipynb\)) Tj ET
+0.878 0.902 0.925 RG 0.70 w 54.00 227.30 m 541.00 227.30 l S
+BT 0.122 0.161 0.216 rg /F2 9.5 Tf 1 0 0 1 62.00 211.30 Tm (1. Leitura e Metadados:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.5 Tf 1 0 0 1 179.00 211.30 Tm (l\352 as imagens em dados/, extrai dimens\365es e tamanho em bytes e gera metadados.csv.) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.5 Tf 1 0 0 1 62.00 196.80 Tm (2. Tabela Global Sum\341ria:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.5 Tf 1 0 0 1 187.00 196.80 Tm (apresenta total de classes \(5\), imagens \(60\), tamanho em bytes/MB e resolu\347\365es.) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.5 Tf 1 0 0 1 62.00 182.30 Tm (3. Tabela por Classe:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.5 Tf 1 0 0 1 166.00 182.30 Tm (detalha objetos, descri\347\365es de fundo, ilumina\347\365es, repeti\347\365es e amostras de cada classe.) Tj ET
+BT 0.122 0.161 0.216 rg /F2 9.5 Tf 1 0 0 1 62.00 167.80 Tm (4. Fun\347\365es MNIST-like:) Tj ET
+BT 0.122 0.161 0.216 rg /F1 9.5 Tf 1 0 0 1 176.00 167.80 Tm (carrega tensores padronizados \(X, y\) e plota mosaicos em cores e 28x28 tons de cinza.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [184.00 614.00 439.00 628.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Kamay821/visao-computacional) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [184.00 597.00 512.00 611.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Kamay821/visao-computacional/tree/main/EP1) >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000289 00000 n 
+0000006824 00000 n 
+0000006921 00000 n 
+0000007023 00000 n 
+0000007118 00000 n 
+0000007291 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7478
+%%EOF

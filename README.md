@@ -3,9 +3,9 @@
 Repositório dedicado aos Exercícios-Programa da disciplina de **Visão Computacional**.
 
 ### Integrantes do Grupo
-- **Integrante 1:** *[Preencher Nome Completo e RA/NUSP]*
-- **Integrante 2:** *[Preencher Nome Completo e RA/NUSP]*
-- **Integrante 3:** *[Preencher Nome Completo e RA/NUSP]*
+- **Integrante 1:** *Carlos Kamay de Souza Abreu*
+- **Integrante 2:** *Gabrielle Ferreira de Oliveira*
+- **Integrante 3:** *Victor Luis Teixeira Reis*
 
 ---
 
